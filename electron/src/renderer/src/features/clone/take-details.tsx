@@ -1,3 +1,4 @@
+import { UseInVideoButton } from '@/components/use-in-video-button';
 import { SaveTakeProfile } from './save-take-profile';
 import { LockVoice } from './lock-voice';
 import { useEffect, useState } from 'react';
@@ -131,7 +132,10 @@ export function TakeDetails({ item }: { item: HistoryItem }) {
           {fullText ?? item.text}
         </p>
         {fullTextFailed ? (
-          <div role="alert" className="flex items-center justify-between gap-3 text-sm text-destructive">
+          <div
+            role="alert"
+            className="flex items-center justify-between gap-3 text-sm text-destructive"
+          >
             <span>{t('clone.history_full_text_failed')}</span>
             <Button size="sm" variant="outline" onClick={() => setFullTextAttempt((n) => n + 1)}>
               {t('common.retry')}
@@ -239,22 +243,20 @@ export function TakeDetails({ item }: { item: HistoryItem }) {
             showLabel
           />
         )}
-        <Button
-          variant="ghost"
-          size="sm"
-          disabled={isGenerating}
-          onClick={() => void reuse()}
-        >
+        <Button variant="ghost" size="sm" disabled={isGenerating} onClick={() => void reuse()}>
           <RepeatIcon />
           {t('clone.history_reuse')}
         </Button>
         {item.audio_path && (
-          <SaveAudioButton
-            url={audioUrl(item.audio_path)}
-            mp3Url={audioMp3Url(item.audio_path)}
-            suggestedName={`voicestudio-${item.id}.wav`}
-            label={t('projects.export')}
-          />
+          <>
+            <SaveAudioButton
+              url={audioUrl(item.audio_path)}
+              mp3Url={audioMp3Url(item.audio_path)}
+              suggestedName={`voicestudio-${item.id}.wav`}
+              label={t('projects.export')}
+            />
+            <UseInVideoButton src={audioUrl(item.audio_path)} name={item.text || 'Narração'} />
+          </>
         )}
         <SaveTakeProfile key={item.id + '-save'} item={item} />
       </div>

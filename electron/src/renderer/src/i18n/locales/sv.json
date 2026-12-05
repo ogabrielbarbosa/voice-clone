@@ -4650,5 +4650,8 @@
     "loading": "Läser in API-aktivitet…",
     "no_matches": "Inga anrop matchar detta filter.",
     "updated": "Senast uppdaterad {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

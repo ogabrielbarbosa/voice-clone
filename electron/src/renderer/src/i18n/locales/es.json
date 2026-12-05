@@ -4652,5 +4652,8 @@
     "loading": "Cargando actividad de la API…",
     "no_matches": "Ninguna solicitud coincide con este filtro.",
     "updated": "Última actualización: {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

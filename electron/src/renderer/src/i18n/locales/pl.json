@@ -4684,5 +4684,8 @@
     "loading": "Wczytywanie aktywności API…",
     "no_matches": "Żadne żądania nie pasują do tego filtra.",
     "updated": "Ostatnia aktualizacja: {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

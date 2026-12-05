@@ -4714,5 +4714,8 @@
     "loading": "جارٍ تحميل نشاط API…",
     "no_matches": "لا توجد طلبات تطابق هذا الفلتر.",
     "updated": "آخر تحديث {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

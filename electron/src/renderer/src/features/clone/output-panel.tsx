@@ -1,3 +1,4 @@
+import { UseInVideoButton } from '@/components/use-in-video-button';
 import { AudioLinesIcon, XIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Button } from '@/components/ui/button';
@@ -42,6 +43,10 @@ export function OutputPanel() {
               url={result.audioPath ? audioUrl(result.audioPath) : undefined}
               mp3Url={result.audioPath ? audioMp3Url(result.audioPath) : undefined}
               suggestedName={`voicestudio-${result.id ?? stamp}.wav`}
+            />
+            <UseInVideoButton
+              src={result.audioPath ? audioUrl(result.audioPath) : undefined}
+              name={text || 'Narração'}
             />
             <Button
               variant="ghost"

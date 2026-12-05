@@ -1,3 +1,4 @@
+import { UseInVideoButton } from '@/components/use-in-video-button';
 import { useConversion, setConversion } from './conversion-state';
 import { Link } from '@tanstack/react-router';
 import { useEffect, useRef, useState } from 'react';
@@ -379,6 +380,10 @@ export function ConvertVoice() {
             <SaveAudioButton
               url={apiPath(result.video_url ?? result.audio_url)}
               suggestedName={`voicestudio-${result.id}${result.video_url ? (/\.\w+$/.exec(result.video_url)?.[0] ?? '.mp4') : '.wav'}`}
+            />
+            <UseInVideoButton
+              src={apiPath(result.video_url ?? result.audio_url)}
+              name="Voz trocada"
             />
           </div>
           {result.video_url ? (

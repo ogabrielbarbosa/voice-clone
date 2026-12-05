@@ -1,3 +1,4 @@
+import { UseInVideoButton } from '@/components/use-in-video-button';
 import { useEffect, useRef, useState } from 'react';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { useTranslation } from 'react-i18next';
@@ -177,6 +178,7 @@ export function SoundEffects() {
               url={apiPath(result.audio_url)}
               suggestedName={`voicestudio-sfx-${result.id}.wav`}
             />
+            <UseInVideoButton src={apiPath(result.audio_url)} name="Efeito sonoro" />
           </div>
           <WaveformPlayer src={apiPath(result.audio_url)} source="sfx-result" height={40} />
         </section>

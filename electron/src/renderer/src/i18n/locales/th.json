@@ -4650,5 +4650,8 @@
     "loading": "กำลังโหลดกิจกรรม API…",
     "no_matches": "ไม่มีคำขอที่ตรงกับตัวกรองนี้",
     "updated": "อัปเดตล่าสุด {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

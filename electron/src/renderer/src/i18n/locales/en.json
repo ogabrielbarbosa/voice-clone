@@ -4650,5 +4650,8 @@
     "loading": "Loading API activity…",
     "no_matches": "No requests match this filter.",
     "updated": "Last updated {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

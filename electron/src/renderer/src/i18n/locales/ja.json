@@ -4650,5 +4650,8 @@
     "loading": "APIアクティビティを読み込み中…",
     "no_matches": "このフィルターに一致するリクエストはありません。",
     "updated": "最終更新 {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

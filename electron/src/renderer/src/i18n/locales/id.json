@@ -4650,5 +4650,8 @@
     "loading": "Memuat aktivitas API…",
     "no_matches": "Tidak ada permintaan yang cocok dengan filter ini.",
     "updated": "Terakhir diperbarui {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

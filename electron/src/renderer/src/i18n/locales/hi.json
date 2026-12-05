@@ -4650,5 +4650,8 @@
     "loading": "API गतिविधि लोड हो रही है…",
     "no_matches": "इस फ़िल्टर से कोई अनुरोध मेल नहीं खाता।",
     "updated": "अंतिम अपडेट {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

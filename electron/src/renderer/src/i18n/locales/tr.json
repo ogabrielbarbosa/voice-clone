@@ -4650,5 +4650,8 @@
     "loading": "API etkinliği yükleniyor…",
     "no_matches": "Bu filtreyle eşleşen istek yok.",
     "updated": "Son güncelleme: {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

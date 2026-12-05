@@ -4652,5 +4652,8 @@
     "loading": "Chargement de l’activité de l’API…",
     "no_matches": "Aucune requête ne correspond à ce filtre.",
     "updated": "Dernière mise à jour : {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

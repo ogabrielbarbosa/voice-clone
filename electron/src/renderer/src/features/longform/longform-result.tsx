@@ -1,3 +1,4 @@
+import { UseInVideoButton } from '@/components/use-in-video-button';
 import { useTranslation } from 'react-i18next';
 import { DownloadIcon, ListIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
@@ -66,6 +67,10 @@ export function StoriesResultDock({
               icon={DownloadIcon}
               disabled={exporting}
               onClick={onDownload}
+            />
+            <UseInVideoButton
+              src={audioSrc(draft.output)}
+              name={draft.output.split('/').pop() || 'História'}
             />
           </>
         )

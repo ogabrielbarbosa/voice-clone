@@ -4650,5 +4650,8 @@
     "loading": "Đang tải hoạt động API…",
     "no_matches": "Không có yêu cầu nào khớp bộ lọc này.",
     "updated": "Cập nhật lần cuối {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

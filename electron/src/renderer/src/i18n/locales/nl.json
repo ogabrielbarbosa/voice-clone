@@ -4650,5 +4650,8 @@
     "loading": "API-activiteit laden…",
     "no_matches": "Geen verzoeken komen overeen met dit filter.",
     "updated": "Laatst bijgewerkt: {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

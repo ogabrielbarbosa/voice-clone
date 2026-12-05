@@ -1,3 +1,5 @@
+import { UseInVideoButton } from '@/components/use-in-video-button';
+import { sendToArtify } from '@/lib/artify-bridge';
 import { dubPreservesBackground } from './dub-flow-state';
 import { dubGuideState } from './dub-project-guide';
 import { translationTargetCode } from '@/lib/translation-targets';
@@ -120,7 +122,7 @@ export function DubExportPanel({ session, disabled }: { session: DubSession; dis
     stems: t('exportModal.pkg_stems_title'),
     clips: t('exportModal.pkg_clips_title'),
   };
-  const save = async () => {
+  const save = async (deliver: typeof saveExport = saveExport) => {
     if (!ready || locked || pending.current) return;
     pending.current = true;
     setSaving(true);
@@ -144,7 +146,7 @@ export function DubExportPanel({ session, disabled }: { session: DubSession; dis
         bitrate,
       });
       const url = apiPath(request.path);
-      const saved = await saveExport(url, request.name);
+      const saved = await deliver(url, request.name);
       if (saved && !saved.canceled && saved.path) {
         recordDubSavedFile(session, saved.path);
         const code = translationTargetCode(session.target);
@@ -344,6 +346,11 @@ export function DubExportPanel({ session, disabled }: { session: DubSession; dis
             {saving ? <LoaderCircleIcon className="animate-spin" /> : <DownloadIcon />}
             {t(saving ? 'common.loading' : 'dub.flow_save')}
           </Button>
+          <UseInVideoButton
+            name="Dublagem"
+            disabled={!ready || locked}
+            onUse={() => void save(sendToArtify)}
+          />
           <DubInfoTip text={t('dub.export_destination_hint')} />
         </div>
       </fieldset>

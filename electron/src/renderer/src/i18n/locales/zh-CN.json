@@ -4650,5 +4650,8 @@
     "loading": "正在加载 API 活动…",
     "no_matches": "没有符合此筛选条件的请求。",
     "updated": "上次更新于 {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }

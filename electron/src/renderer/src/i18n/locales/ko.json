@@ -4650,5 +4650,8 @@
     "loading": "API 활동을 불러오는 중…",
     "no_matches": "이 필터와 일치하는 요청이 없습니다.",
     "updated": "마지막 업데이트 {{time}}"
+  },
+  "artify": {
+    "use_in_video": "Use in video"
   }
 }
