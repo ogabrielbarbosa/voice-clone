@@ -1,5 +1,5 @@
 import { UseInVideoButton } from '@/components/use-in-video-button';
-import { sendToArtify } from '@/lib/artify-bridge';
+import { sendToArtify, usableInVideo } from '@/lib/artify-bridge';
 import { dubPreservesBackground } from './dub-flow-state';
 import { dubGuideState } from './dub-project-guide';
 import { translationTargetCode } from '@/lib/translation-targets';
@@ -348,7 +348,7 @@ export function DubExportPanel({ session, disabled }: { session: DubSession; dis
           </Button>
           <UseInVideoButton
             name="Dublagem"
-            disabled={!ready || locked}
+            disabled={!ready || locked || !usableInVideo(format)}
             onUse={() => void save(sendToArtify)}
           />
           <DubInfoTip text={t('dub.export_destination_hint')} />

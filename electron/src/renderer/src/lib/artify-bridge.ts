@@ -14,3 +14,8 @@ export async function sendToArtify(url: string, name: string): Promise<null> {
   window.open(useInVideoUrl(url, name));
   return null;
 }
+
+/** Formato do Dub que vira áudio/vídeo no projeto (legenda, texto e pacotes não). */
+export function usableInVideo(format: string): boolean {
+  return format === 'wav' || format === 'mp3' || format === 'mp4';
+}
