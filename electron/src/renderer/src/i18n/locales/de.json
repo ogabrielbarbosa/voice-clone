@@ -2417,7 +2417,8 @@
     "dictation": "Diktat",
     "settings": "Einstellungen",
     "design": "Sprachdesign",
-    "clone": "Stimmklonen"
+    "clone": "Stimmklonen",
+    "convert_voice": "Stimme ändern"
   },
   "profiles": {
     "locked": "Stimme gesperrt! Die Identität ist nun über alle Generationen hinweg einheitlich.",

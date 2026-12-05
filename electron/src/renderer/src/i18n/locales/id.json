@@ -2417,7 +2417,8 @@
     "dictation": "Dikte",
     "settings": "Pengaturan",
     "design": "Desain Suara",
-    "clone": "Kloning suara"
+    "clone": "Kloning suara",
+    "convert_voice": "Change voice"
   },
   "profiles": {
     "locked": "Suara terkunci! Identitas sekarang konsisten di semua generasi.",

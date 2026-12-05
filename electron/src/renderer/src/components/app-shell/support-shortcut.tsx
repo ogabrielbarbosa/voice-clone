@@ -1,3 +1,4 @@
+import { isEmbedded } from '@/lib/embed';
 import { Link } from '@tanstack/react-router';
 import { GemIcon } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
@@ -13,7 +14,7 @@ import { runRendererTask } from '@/lib/global-error-recovery';
 const CLASSES =
   'support-shortcut app-no-drag flex items-center gap-1 px-1.5 focus-visible:outline-2 focus-visible:outline-ring';
 
-export function SupportShortcut({
+function SupportShortcutInner({
   labelClassName,
 }: {
   /** Lets a narrow header drop the visible label; the link keeps it as its name. */
@@ -60,4 +61,9 @@ export function SupportShortcut({
       <GithubStar />
     </div>
   );
+}
+
+/** artify: fora da interface embutida no app do artify. */
+export function SupportShortcut(props: { labelClassName?: string }) {
+  return isEmbedded() ? null : <SupportShortcutInner {...props} />;
 }

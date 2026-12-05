@@ -2417,7 +2417,8 @@
     "dictation": "Diktering",
     "settings": "Inställningar",
     "design": "Röstdesign",
-    "clone": "Röstkloning"
+    "clone": "Röstkloning",
+    "convert_voice": "Change voice"
   },
   "profiles": {
     "locked": "Rösten låst! Identiteten är nu konsekvent över alla generationer.",

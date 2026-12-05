@@ -360,7 +360,8 @@
     "saved": "Gardado",
     "gallery": "Galería",
     "batch_dub": "Dobraxe por lotes",
-    "transcribe": "Transcribe"
+    "transcribe": "Transcribe",
+    "convert_voice": "Cambiar voz"
   },
   "backend": {
     "starting": "Iniciando o motor local…",

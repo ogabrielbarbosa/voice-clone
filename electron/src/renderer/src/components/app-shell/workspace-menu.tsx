@@ -26,6 +26,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip
 import { setWorkspace, useWorkspace } from '@/lib/store/workspace';
 import { cn } from '@/lib/utils';
 import './workspace-menu.css';
+import { EMBED_HIDDEN, isEmbedded } from '@/lib/embed';
 
 type Destination = readonly [
   to:
@@ -49,30 +50,39 @@ type Destination = readonly [
   activate?: () => void,
 ];
 
+
+// artify: dentro do app do artify, só o que é voz; "Ferramentas" vira "Trocar voz".
+function forEmbed(list: Destination[]): Destination[] {
+  if (!isEmbedded()) return list;
+  return list
+    .filter(([to]) => !EMBED_HIDDEN.includes(to))
+    .map((d): Destination => (d[0] === '/tools' ? [d[0], 'nav.convert_voice', d[2], d[3]] : d));
+}
+
 const openSaved = () => setWorkspace({ libraryOpen: true, libraryTab: 'voices' });
 
-const voiceDestinations: Destination[] = [
+const voiceDestinations: Destination[] = forEmbed([
   ['/clone', 'nav.clone_short', FingerprintIcon, openSaved],
   ['/design', 'designWorkspace.title', WandSparklesIcon],
   ['/personas', 'nav.saved', UsersRoundIcon, openSaved],
   ['/gallery', 'nav.gallery', LibraryIcon],
-];
-const storyDestinations: Destination[] = [
+]);
+const storyDestinations: Destination[] = forEmbed([
   ['/stories', 'nav.stories', AudioLinesIcon],
   ['/audiobook', 'audiobook.title', BookOpenIcon],
-];
-const dubDestinations: Destination[] = [
+]);
+const dubDestinations: Destination[] = forEmbed([
   ['/dub', 'dubWorkspace.title', FilmIcon],
   ['/batch', 'nav.batch_dub', LayersIcon],
-];
-const laterDestinations: Destination[] = [
+]);
+const laterDestinations: Destination[] = forEmbed([
   ['/transcriptions', 'nav.transcribe', MicIcon],
   ['/workflows', 'workflows.title', WorkflowIcon],
   ['/projects', 'projects.title', FolderIcon],
   ['/tools', 'tools.title', WrenchIcon],
   ['/integrations', 'integrationCatalog.title', BlocksIcon],
   ['/api-activity', 'nav.api_activity', ActivityIcon],
-];
+]);
 
 const itemClass =
   'workspace-nav-item group relative flex h-9 min-w-0 items-center overflow-hidden rounded-lg text-sm text-sidebar-foreground/80 outline-none transition-colors hover:bg-sidebar-accent/50 hover:text-sidebar-foreground focus-visible:ring-2 focus-visible:ring-ring';

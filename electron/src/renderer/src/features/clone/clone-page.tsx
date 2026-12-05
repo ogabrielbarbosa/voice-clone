@@ -38,6 +38,7 @@ import { DEMO_PROFILE_ID, useCloneDemo } from '@/hooks/use-clone-demo';
 import { runRendererTask } from '@/lib/global-error-recovery';
 import { SynthesisDock } from '@/components/synthesis-dock';
 import { isSynthesizeShortcut } from './synthesize-shortcut';
+import { embedPrefill } from '@/lib/embed';
 
 const DEMO_PROMPTED_KEY = 'omnivoice.demoClonePrompted';
 
@@ -92,6 +93,19 @@ export function ClonePage() {
       // The current session still receives guidance when storage is unavailable.
     }
   }, [selectedId, t, text]);
+  // artify: "Gerar narração" do card chega como #/clone?text=... (na abertura ou com a página já aberta).
+  useEffect(() => {
+    const apply = () => {
+      const prefill = embedPrefill(window.location.hash);
+      if (!prefill) return;
+      setCloneSetting('text', prefill);
+      const hash = window.location.hash;
+      history.replaceState(history.state, '', window.location.pathname + window.location.search + hash.slice(0, hash.indexOf('?')));
+    };
+    apply();
+    window.addEventListener('hashchange', apply);
+    return () => window.removeEventListener('hashchange', apply);
+  }, []);
   const previousVoice = useRef({
     id: selectedId,
     file: reference.file,

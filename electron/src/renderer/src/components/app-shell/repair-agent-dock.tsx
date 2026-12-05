@@ -1,3 +1,4 @@
+import { isEmbedded } from '@/lib/embed';
 import { Suspense, useEffect, useState } from 'react';
 import { useStore } from '@tanstack/react-store';
 import { retryableLazy } from '@/lib/lazy-boundary';
@@ -11,7 +12,7 @@ const VoiceStudioAgent = retryableLazy(
 );
 
 /** Lazy wrapper so the repair/assistant dock and its SVG icons only load when opened or active. */
-export function RepairAgentDock() {
+function RepairAgentDockInner() {
   const conversationActive = useStore(
     agentConversation,
     (state) => state.messages.length > 0 || Boolean(state.activeId),
@@ -38,3 +39,8 @@ export function RepairAgentDock() {
   );
 }
 
+
+/** artify: fora da interface embutida no app do artify. */
+export function RepairAgentDock() {
+  return isEmbedded() ? null : <RepairAgentDockInner />;
+}

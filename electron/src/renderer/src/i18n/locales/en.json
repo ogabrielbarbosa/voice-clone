@@ -360,7 +360,8 @@
     "saved": "Saved",
     "gallery": "Gallery",
     "batch_dub": "Batch Dubbing",
-    "transcribe": "Transcribe"
+    "transcribe": "Transcribe",
+    "convert_voice": "Change voice"
   },
   "backend": {
     "starting": "Starting the local engine…",

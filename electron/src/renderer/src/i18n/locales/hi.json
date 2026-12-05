@@ -2417,7 +2417,8 @@
     "settings": "सेटिंग्स",
     "design": "आवाज डिजाइन",
     "clone": "आवाज़ की क्लोनिंग",
-    "dictation": "श्रुतलेखन"
+    "dictation": "श्रुतलेखन",
+    "convert_voice": "Change voice"
   },
   "profiles": {
     "locked": "आवाज लॉक! पहचान अब सभी पीढ़ियों में एक समान है।",

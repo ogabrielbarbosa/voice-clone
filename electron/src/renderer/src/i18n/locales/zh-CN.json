@@ -2417,7 +2417,8 @@
     "settings": "设置",
     "dictation": "听写",
     "batch_dub": "批量配音",
-    "design": "声音设计"
+    "design": "声音设计",
+    "convert_voice": "Change voice"
   },
   "compare": {
     "title": "A/B 语音比较",

@@ -2417,7 +2417,8 @@
     "dictation": "받아쓰기",
     "settings": "설정",
     "design": "음성 디자인",
-    "clone": "음성 복제"
+    "clone": "음성 복제",
+    "convert_voice": "Change voice"
   },
   "profiles": {
     "lock_failed": "프로필을 잠그지 못했습니다.",

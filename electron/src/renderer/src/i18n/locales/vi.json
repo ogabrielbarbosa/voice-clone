@@ -2417,7 +2417,8 @@
     "settings": "Cài đặt",
     "design": "Thiết kế giọng nói",
     "clone": "Nhân bản giọng nói",
-    "dictation": "Nhập liệu bằng giọng nói"
+    "dictation": "Nhập liệu bằng giọng nói",
+    "convert_voice": "Change voice"
   },
   "profiles": {
     "locked": "Giọng nói bị khóa! Bản sắc bây giờ nhất quán qua tất cả các thế hệ.",

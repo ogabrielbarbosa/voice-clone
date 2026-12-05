@@ -2419,7 +2419,8 @@
     "dictation": "Dictée",
     "settings": "Paramètres",
     "design": "Conception vocale",
-    "clone": "Clonage vocal"
+    "clone": "Clonage vocal",
+    "convert_voice": "Changer de voix"
   },
   "profiles": {
     "locked": "Voix verrouillée ! L’identité est désormais cohérente à travers toutes les générations.",

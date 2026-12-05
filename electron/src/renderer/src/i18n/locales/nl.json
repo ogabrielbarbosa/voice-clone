@@ -2417,7 +2417,8 @@
     "settings": "Instellingen",
     "design": "Stemontwerp",
     "clone": "Stemklonen",
-    "dictation": "Dicteren"
+    "dictation": "Dicteren",
+    "convert_voice": "Change voice"
   },
   "profiles": {
     "locked": "Stem vergrendeld! Identiteit is nu consistent voor alle generaties.",

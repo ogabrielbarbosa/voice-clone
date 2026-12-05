@@ -2417,7 +2417,8 @@
     "dictation": "Dikte",
     "settings": "Ayarlar",
     "design": "Ses Tasarımı",
-    "clone": "Ses klonlama"
+    "clone": "Ses klonlama",
+    "convert_voice": "Change voice"
   },
   "profiles": {
     "locked": "Ses kilitli! Kimlik artık tüm nesiller arasında tutarlıdır.",

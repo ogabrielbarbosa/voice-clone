@@ -2443,7 +2443,8 @@
     "settings": "Ustawienia",
     "design": "Projekt głosu",
     "clone": "Klonowanie głosu",
-    "dictation": "Dyktowanie"
+    "dictation": "Dyktowanie",
+    "convert_voice": "Change voice"
   },
   "profiles": {
     "locked": "Głos zablokowany! Tożsamość jest teraz spójna we wszystkich pokoleniach.",

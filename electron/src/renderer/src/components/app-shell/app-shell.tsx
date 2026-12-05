@@ -12,6 +12,7 @@ import { AnalyticsConsentBanner } from '@/components/analytics-consent';
 import { NowPlayingDock } from '@/components/now-playing-dock';
 import { KEPT_PATHS, KeepAliveOutlet } from './keep-alive-outlet';
 import { Activity, useState } from 'react';
+import { isEmbedded } from '@/lib/embed';
 
 export function AppShell() {
   const backend = useBackendStatus();
@@ -70,11 +71,11 @@ export function AppShell() {
           </Activity>
         )}
       </div>
-      <AnalyticsConsentBanner />
+      {!isEmbedded() && <AnalyticsConsentBanner />}
       <NowPlayingDock />
       {/* Native drag-region hit testing follows document order. Keep these
           no-drag controls after every workspace titlebar, outside BackendGate. */}
-      <AccountCorner backendStage={backend.stage} />
+      {!isEmbedded() && <AccountCorner backendStage={backend.stage} />}
     </div>
   );
 }
