@@ -2,6 +2,7 @@
 @import 'tw-animate-css';
 @import 'shadcn/tailwind.css';
 @import './t3-theme.css';
+@import './artify-theme.css';
 
 @source '../../../shared/components/SearchableSelect.jsx';
 @source '../../../shared/components/LanguageFlag.jsx';
