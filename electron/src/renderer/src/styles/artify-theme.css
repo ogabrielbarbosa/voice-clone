@@ -9,8 +9,8 @@
   --font-heading: 'Outfit', 'Roboto', ui-sans-serif, system-ui, sans-serif;
 }
 
-:root.dark,
-.dark {
+/* Repetir .dark vence o html[data-theme-id]:not([data-theme-id='']) das paletas do VoiceStudio. */
+html.dark.dark.dark {
   --studio-dark-canvas: #09090b;
   --studio-dark-sidebar: #0b0b0d;
   --studio-dark-text: #fafafa;
@@ -34,4 +34,21 @@
   --update: #e4ff57;
   --update-foreground: #e4ff57;
   --accent-text: #e4ff57;
+  --app-chrome-background: #0b0b0d;
+  --toolbar-background: #0b0b0d;
+  --message-action: #e4ff57;
+  --message-action-foreground: #0b0d02;
+  --message-action-hover: #eeff8a;
+  --accent: #ffffff0d;
+  --muted: #ffffff08;
+  --secondary: #ffffff08;
+  --sidebar-foreground: #fafafa;
+  --sidebar-muted-foreground: #9f9fa9;
+  --sidebar-row-hover: #ffffff0a;
+  --sidebar-row-selected: #ffffff0d;
+  background-image: none;
+}
+
+body {
+  font-family: 'Roboto', ui-sans-serif, system-ui, sans-serif;
 }
